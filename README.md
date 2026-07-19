@@ -32,7 +32,9 @@ Cards that create a lot of consistency could alter the old school "rythm", so we
 <img src="https://1.bp.blogspot.com/-gkhEjv7-lzI/Xb84vd2mn6I/AAAAAAAAUaI/ylO-xHsMMYUnBrI43wgRlzzM0JKEcI3JwCLcBGAsYHQ/s1600/Scryings%2BWrap.png" width="400">
 
 # Featured Cards
-![Man-o'-War](https://cards.scryfall.io/png/front/4/d/4dbf9bf9-75cd-4b25-a3a1-43b7e029700b.png?1783946999 | width=233) ![Zuran Orb](https://cards.scryfall.io/png/front/3/a/3a9d1082-a862-45d4-9e5e-392e879fead6.png?1783947454 | width=233) ![Kjeldoran Outpost](https://cards.scryfall.io/png/front/e/0/e0769fc7-50b5-4b49-8aff-af04536288fb.png?1783947157 | width=233)
+<img src="https://cards.scryfall.io/png/front/4/d/4dbf9bf9-75cd-4b25-a3a1-43b7e029700b.png?1783946999" width="400">
+<img src="https://cards.scryfall.io/png/front/3/a/3a9d1082-a862-45d4-9e5e-392e879fead6.png?1783947454" width="400">
+<img src="https://cards.scryfall.io/png/front/e/0/e0769fc7-50b5-4b49-8aff-af04536288fb.png?1783947157" width="400">
 
 # Images
 Images are included here in three sizes and stores with ScryfallId as their name.
